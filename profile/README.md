@@ -31,6 +31,7 @@ Website: [https://auracube.tech](https://auracube.tech) · Trust Center: [https:
 
 - **Corporate Portal:** [https://auracube.tech](https://auracube.tech)
 - **LinkedIn:** [https://www.linkedin.com/company/auracubeofficial/](https://www.linkedin.com/company/auracubeofficial/)
+- **Product Hunt:** [https://www.producthunt.com/products/auracube-suite](https://www.producthunt.com/products/auracube-suite)
 - **YouTube:** [https://www.youtube.com/@auracubetech](https://www.youtube.com/@auracubetech)
 - **Instagram:** [https://www.instagram.com/auracubeofficial](https://www.instagram.com/auracubeofficial)
 - **TikTok:** [https://www.tiktok.com/@auracubeofficial](https://www.tiktok.com/@auracubeofficial)

@@ -23,9 +23,12 @@ Website: [https://auracube.tech](https://auracube.tech) | Pricing: [https://aura
 - **Free Domain Security Posture Grader (DMARC, SPF, CAA & TLS 1.3):** [auracube.tech/tools/domain-security-grader](https://auracube.tech/tools/domain-security-grader)
 - **UAE & GCC Corporate Domain Security Benchmark (CC BY 4.0):** [auracube.tech/research/uae-domain-security-benchmark](https://auracube.tech/research/uae-domain-security-benchmark)
 - **UAE TRN, IBAN & 5% VAT Validator:** [auracube.tech/tools/uae-trn-iban-vat-validator](https://auracube.tech/tools/uae-trn-iban-vat-validator)
+- **WhatsApp Quote Link & Aani QR Generator:** [auracube.tech/tools/whatsapp-quote-link-generator](https://auracube.tech/tools/whatsapp-quote-link-generator)
+- **UAE Construction Site Handover Readiness Calculator:** [auracube.tech/tools/site-handover-readiness-calculator](https://auracube.tech/tools/site-handover-readiness-calculator)
 - **`AuraCube/auracube-pqc`** (Pure-Rust Post-Quantum Cryptography — NIST FIPS 203/204/205): [github.com/AuraCube/auracube-pqc](https://github.com/AuraCube/auracube-pqc)
 - **`AuraCube/uae-vat-iban`** (Zero-dependency TypeScript/JS UAE TRN, AE IBAN & 5% VAT library): [github.com/AuraCube/uae-vat-iban](https://github.com/AuraCube/uae-vat-iban)
 - **`AuraCube/laravel-uae-compliance`** (Laravel 11/12/13 validation rules & integer-fils AED VAT calculator): [github.com/AuraCube/laravel-uae-compliance](https://github.com/AuraCube/laravel-uae-compliance)
+- **`AuraCube/uae-domain-security-benchmark`** (CC BY 4.0 UAE & GCC Domain Security Benchmark dataset + zero-dependency passive SPF/DMARC/CAA/TLS 1.3 CLI): [github.com/AuraCube/uae-domain-security-benchmark](https://github.com/AuraCube/uae-domain-security-benchmark)
 
 ---
 
